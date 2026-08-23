@@ -18,6 +18,8 @@ header {
     background-color: #cadedb;
     padding: var(--m-size);
     height: var(--xl-size);
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+
 }
 .header-content {
     display: grid;
@@ -144,4 +146,54 @@ i {
     cursor: pointer;
     margin-bottom: var(--m-size);
     justify-self: end;
+}
+nav.bottom-nav-bar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: var(--xl-size);
+    background-color: var(--primary-color);
+    display: flex;
+    justify-content: space-around;
+    padding: var(--s-size) 0;
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+}
+.bottom-nav-bar button {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+.bottom-nav-bar button:hover {
+    color: var(--gray-color);
+}
+.bottom-nav-bar button i {
+    pointer-events: none; /* عشان الأيقونات ما تتأثر بالضغط */
+}
+.bottom-nav-bar button.active {
+    color: var(--black-color);
+}
+.bottom-nav-bar button:not(.active) {
+    color: var(--gray-color);
+}
+img {
+    width: 35px;
+    height: 35px;
+}
+img:hover {
+    transform: scale(1.1);
+    transition: transform 0.2s;
+}
+img:active {
+    transform: scale(0.9);
+    transition: transform 0.1s;
+}
+img:focus {
+    outline: none;
+}
+#todo-list-btn img {
+    width: 40px;
+    height: 40px;
+    padding: 5px;
+    margin: 5px;
 }
