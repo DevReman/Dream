@@ -7,15 +7,25 @@
     <title>Dream</title>
 </head>
 <body>
+    <header>
+        <div class="header-content">
+            <h1>المهام</h1>
+        </div> 
+    </header>
+
+    <div class="todo-container">
+        <div class="input-section">
+            <input type="text" id="task-input" placeholder="أدخل مهمة جديدة">
+            <button id="add-task-btn">إضافة</button>
+        </div>
+        <ul id="task-list"></ul>
+    </div>
+
     <nav class="bottom-nav-bar">
-        <button id="user-btn"><img src="src/icon/userO.png" alt="User"></button>
-        <button id="home-btn"><img src="src/icon/timer.png" alt="Home"></button>
         <a href="to-do-list.html" id="todo-list-btn"><img src="src/icon/to-do.png" alt="To-Do List"></a>
+        <a href="index.html" id="timer-btn"><img src="src/icon/timer.png" alt="timer"></a>
+        <button id="user-btn"><img src="src/icon/userO.png" alt="User"></button>
     </nav>
-    <h1>المهام</h1>
-    <input type="text" id="task-input" placeholder="أدخل مهمة جديدة">
-    <button id="add-task-btn">إضافة</button>
-    <ul id="task-list"></ul>
 
     <script src="to-do-list.js"></script>
 </body>

@@ -168,7 +168,7 @@ nav.bottom-nav-bar {
     color: var(--gray-color);
 }
 .bottom-nav-bar button i {
-    pointer-events: none; /* عشان الأيقونات ما تتأثر بالضغط */
+    pointer-events: none;
 }
 .bottom-nav-bar button.active {
     color: var(--black-color);
@@ -192,6 +192,12 @@ img:focus {
     outline: none;
 }
 #todo-list-btn img {
+    width: 40px;
+    height: 40px;
+    padding: 5px;
+    margin: 5px;
+}
+#timer-btn img {
     width: 40px;
     height: 40px;
     padding: 5px;
